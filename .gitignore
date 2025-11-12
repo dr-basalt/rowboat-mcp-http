@@ -5,9 +5,9 @@ package-lock.json
 # Build output
 dist/
 build/
-*.js
-*.js.map
-*.d.ts
+dist/**/*.js
+dist/**/*.js.map
+dist/**/*.d.ts
 
 # Logs
 logs/
