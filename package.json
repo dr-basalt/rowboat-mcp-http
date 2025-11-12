@@ -1,0 +1,32 @@
+{
+  "name": "rowboat-mcp-http",
+  "version": "0.1.0",
+  "description": "MCP server providing HTTP request capabilities for Rowboat",
+  "type": "module",
+  "bin": {
+    "rowboat-mcp-http": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "http",
+    "rowboat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
